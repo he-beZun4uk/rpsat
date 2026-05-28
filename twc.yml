@@ -1,0 +1,4 @@
+name: meowboro-keys
+type: python
+build_command: pip install -r requirements.txt
+start_command: gunicorn wsgi:app
